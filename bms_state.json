@@ -1,53 +1,12 @@
 {
-  "shows": {
-    "PVPZ|41559|20261219|ELITE": {
-      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-      "time": "09:40 AM",
-      "date": "20261219",
-      "cat": "ELITE",
-      "price": "508.34",
-      "status": "1"
-    },
-    "PVPZ|41560|20261219|ELITE": {
-      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-      "time": "01:05 PM",
-      "date": "20261219",
-      "cat": "ELITE",
-      "price": "508.34",
-      "status": "1"
-    },
-    "PVPZ|41561|20261219|ELITE": {
-      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-      "time": "04:30 PM",
-      "date": "20261219",
-      "cat": "ELITE",
-      "price": "508.34",
-      "status": "1"
-    },
-    "PVPZ|41562|20261219|ELITE": {
-      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-      "time": "07:45 PM",
-      "date": "20261219",
-      "cat": "ELITE",
-      "price": "508.34",
-      "status": "1"
-    },
-    "PVPZ|41563|20261219|ELITE": {
-      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-      "time": "11:00 PM",
-      "date": "20261219",
-      "cat": "ELITE",
-      "price": "508.34",
-      "status": "1"
-    }
-  },
+  "shows": {},
   "dates": {
-    "20261216": "AVAILABLE",
-    "20261217": "AVAILABLE",
-    "20261218": "AVAILABLE",
-    "20261219": "BOOKABLE",
-    "20261220": "AVAILABLE",
-    "20261221": "NOT_OPEN",
-    "20261222": "NOT_OPEN"
+    "20261220": "BOOKABLE",
+    "20261221": "AVAILABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "AVAILABLE",
+    "20261224": "NOT_OPEN",
+    "20261225": "NOT_OPEN",
+    "20261226": "NOT_OPEN"
   }
 }
